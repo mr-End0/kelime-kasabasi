@@ -1,0 +1,196 @@
+#A1 grammar
+She ___ from Izmir.|is|are|am|be|“She” tekil özne: is.
+They ___ like cold tea.|don't|doesn't|isn't|not|“They” ile olumsuzda don't kullanılır.
+There ___ two chairs in the room.|are|is|has|be|“Two chairs” çoğul.
+This is my brother. ___ name is Ali.|His|Her|He|Its|Erkek için iyelik sıfatı: his.
+I can ___ a bike.|ride|rides|riding|to ride|“Can”den sonra fiil yalın kalır.
+We have English ___ Monday.|on|in|at|to|Günlerle “on” kullanılır.
+#A2 grammar
+We ___ to the beach yesterday.|went|go|goes|gone|“Yesterday” geçmiş zamanı gösterir.
+My bag is ___ than yours.|heavier|heavy|heaviest|more heavy|“Than” karşılaştırma ister. Heavy → heavier.
+Look! It ___ outside.|is snowing|snows|snow|snowed|“Look!” şu an olan bir olayı gösterir.
+How ___ milk do we need?|much|many|any|few|“Milk” sayılamaz.
+I'm going to ___ my aunt tomorrow.|visit|visiting|visited|visits|“Going to”dan sonra fiil yalın gelir.
+There isn't ___ bread left.|any|some|many|a|Olumsuz cümlede “any” kullanılır.
+#B1 grammar
+I have lived here ___ 2019.|since|for|from|during|Başlangıç noktası verildiğinde “since” kullanılır.
+If it rains, we ___ at home.|will stay|stayed|would stay|staying|Gerçek olasılık: if + present, will.
+The bridge ___ in 1973.|was built|built|is building|has built|Köprü yapılmıştır: edilgen geçmiş.
+She asked me where I ___.|lived|do live|did live|living|Dolaylı soruda düz cümle sırası ve geçmiş zaman kullanılır.
+While I ___ dinner, the lights went out.|was cooking|cooked|am cooking|have cooked|Uzun süren eylem: past continuous.
+You ___ wear a helmet. It's the law.|must|might|can|would|Yasal zorunluluk: must.
+#B2 grammar
+If I ___ about the traffic, I would have left earlier.|had known|knew|have known|would know|Geçmişte gerçekleşmemiş koşul: if + had + V3.
+She regrets ___ the job offer last year.|turning down|to turn down|turn down|turned down|Geçmişteki bir pişmanlık: regret + -ing.
+Hardly ___ the station when the train left.|had we reached|we had reached|we reached|did we reached|“Hardly” başa gelince cümle devrik olur.
+By next June, they ___ the tunnel.|will have finished|will finish|finish|have finished|Gelecekte bir andan önce bitmiş olacak: will have + V3.
+He is said ___ three languages.|to speak|speaking|that he speaks|speak|“Is said” yapısından sonra to + fiil gelir.
+I'd rather you ___ anyone about this.|didn't tell|don't tell|won't tell|not telling|“I'd rather you” ile geçmiş zaman biçimi kullanılır.
+#A1 vocabulary
+I drink water from a ___.|glass|plate|spoon|chair|Su içtiğin kap.
+My mother's sister is my ___.|aunt|uncle|cousin|daughter|Annenin kız kardeşi: teyze.
+It is cold. Put on your ___.|coat|sandals|sunglasses|swimsuit|Soğukta giydiğin kalın şey.
+We buy medicine at the ___.|pharmacy|bakery|library|cinema|İlaç satılan yer.
+Breakfast is in the ___.|morning|evening|night|afternoon|Kahvaltının vakti.
+A ___ has two wheels.|bicycle|car|boat|bus|İki tekerlekli taşıt.
+#A2 vocabulary
+The film was so ___ that I fell asleep.|boring|exciting|funny|scary|Uykunu getiren film nasıldır?
+Could I ___ your pen for a minute?|borrow|lend|spend|keep|Ödünç almak: borrow. Ödünç vermek: lend.
+Take an umbrella. The sky looks ___.|cloudy|sunny|clean|dry|Yağmur işareti olan gökyüzü.
+We missed the train, so we ___ for the next one.|waited|looked|asked|paid|“For the next one” ile uyumlu fiil.
+The soup needs more ___. It has no taste.|salt|ice|water|bread|Tat veren malzeme.
+She ___ her leg while skiing.|broke|dropped|lost|cut off|Kırmak: break, broke.
+#B1 vocabulary
+Please ___ the form and sign it.|fill in|give up|turn off|look after|Form doldurmak: fill in.
+The match was ___ because of the storm.|cancelled|improved|invited|delivered|Fırtına yüzünden yapılmadı.
+He has a good ___ of humour.|sense|idea|kind|feel|Kalıp: a sense of humour.
+The new phone is ___ value for money.|good|high|big|strong|Kalıp: good value for money.
+I'm looking forward to ___ you.|seeing|see|saw|seen|“Look forward to”dan sonra -ing gelir.
+We ran ___ of milk this morning.|out|off|over|away|Tükenmek: run out of.
+#B2 vocabulary
+The company had to ___ fifty workers after the crisis.|lay off|take on|set up|carry out|İşten çıkarmak: lay off.
+Her explanation was so ___ that no one doubted it.|convincing|vague|reluctant|fragile|Kimse şüphe etmediyse ikna ediciydi.
+The two reports ___ each other, so one must be wrong.|contradict|confirm|resemble|accompany|Biri yanlışsa birbiriyle çelişiyorlar.
+You should ___ into account the cost of travel.|take|make|put|give|Kalıp: take into account.
+The plan has several ___, such as high cost and slow results.|drawbacks|benefits|outcomes|targets|Yüksek maliyet ve yavaş sonuç olumsuz yönlerdir.
+Prices have risen ___ since last year, by almost forty percent.|sharply|barely|slightly|rarely|Yüzde kırk büyük bir artıştır.
+#A1 meanings
+Which word means “not big”?|small|tall|long|heavy|Büyük olmayan.
+Which word is a day of the week?|Thursday|January|summer|noon|Haftanın bir günü.
+Which word means “the place where you sleep”?|bedroom|kitchen|garden|garage|Uyuduğun oda.
+Which word means “very good”?|great|bad|late|poor|“İyi”nin güçlüsü.
+Which word means “a person who teaches”?|teacher|doctor|driver|farmer|Öğreten kişi.
+Which word is the opposite of “open”?|closed|new|clean|full|Açığın karşıtı.
+#A2 meanings
+Which word means “a long trip”?|journey|station|ticket|luggage|Uzun yolculuk.
+Which word means “to stop working, for a machine”?|break down|get up|look for|put on|Makine bozulması.
+Which word means “not expensive”?|cheap|rare|wide|empty|Pahalı olmayan.
+Which word means “a person who lives next door”?|neighbour|stranger|guest|partner|Yan evde oturan kişi.
+Which word means “to choose not to remember, or fail to remember”?|forget|forgive|follow|finish|Hatırlamamak.
+Which word means “feeling that you want to drink”?|thirsty|hungry|sleepy|angry|İçme isteği.
+#B1 meanings
+Which word means “to say you will not do or accept something”?|refuse|advise|admit|suggest|Kabul etmemek.
+Which word means “a strong wish to know more”?|curiosity|courage|patience|disappointment|Daha çok bilme isteği.
+Which word means “to make something better”?|improve|damage|avoid|repeat|İyileştirmek.
+Which word means “at the present time”?|currently|eventually|recently|suddenly|“Şu anda” anlamı.
+Which word means “money you pay for a journey by bus or taxi”?|fare|fine|salary|loan|Yol ücreti.
+Which word means “to postpone until later”?|put off|take off|call back|give away|Ertelemek.
+#B2 meanings
+Which word means “unwilling to do something”?|reluctant|eager|grateful|relevant|İsteksiz.
+Which word means “happening everywhere, very common”?|widespread|scarce|temporary|remote|Çok yaygın.
+Which word means “to say something is true without proof”?|claim|deny|prove|withdraw|Kanıt sunmadan ileri sürmek.
+Which word means “able to be believed or trusted”?|credible|obscure|biased|hostile|İnanılabilir, güvenilir.
+Which word means “to gradually become less or worse”?|decline|flourish|expand|emerge|Azalmak, gerilemek.
+Which word means “a result that was not planned”?|side effect|main purpose|key feature|turning point|İstenmeyen yan sonuç.
+#A1 reading
+Hello! I'm Lina. I'm eleven. I have a dog and two birds. My dog's name is Pasha. ¶How many birds does Lina have?|Two|One|Three|Eleven|“two birds” ifadesini bul.
+The shop opens at nine and closes at six. It is closed on Sunday. ¶When is the shop closed?|On Sunday|At nine|On Monday|Every day|“closed on” sonrasına bak.
+Tom gets up at seven. He has toast and tea. Then he walks to school with Sam. ¶How does Tom go to school?|On foot|By bus|By car|By bike|“walks” yürümektir.
+There is a small park near my house. I play football there after school. ¶Where is the park?|Near the house|Near the sea|At school|In the city centre|“near my house” ifadesini bul.
+Anna is thirsty. She wants orange juice, but there is only water. ¶What can Anna drink now?|Water|Orange juice|Milk|Tea|“only water” ne demek?
+Dear Can, my birthday party is on Friday at four. Please bring your guitar! Ela ¶What does Ela want Can to bring?|A guitar|A cake|A gift|A friend|“bring” fiilinden sonrasına bak.
+#A2 reading
+We planned to camp by the lake, but the ground was too wet. We slept in the car and laughed all night. ¶Where did they sleep?|In the car|In a tent|By the lake|At a hotel|“But” sonrasında plan değişiyor.
+The museum is free for students on Tuesdays. On other days they pay half price. ¶What do students pay on Friday?|Half price|Nothing|Full price|Double|Cuma, “other days” içinde.
+Lost: small grey cat with a blue collar. She is shy, so please don't chase her. Call the number below. ¶What should you do if you see the cat?|Phone the owner|Run after her|Take off her collar|Give her a name|“Please don't” ve “Call” kısımlarına bak.
+Murat started swimming last year because his back hurt. Now the pain is gone, but he still swims every morning. ¶Why did Murat start swimming?|His back hurt|He wanted to win races|His friend invited him|He lived near the sea|“Because” nedeni verir.
+The bus to the airport leaves every twenty minutes. The journey takes about an hour, so leave early. ¶How long is the trip to the airport?|About an hour|Twenty minutes|Half an hour|Two hours|“takes” süreyi anlatır. 20 dakika seferlerin arasıdır.
+I bought these boots online. They look great, but they are one size too small. I'm sending them back. ¶What is wrong with the boots?|They are too small|They are the wrong colour|They are broken|They are too heavy|“But” sonrasındaki sorunu bul.
+#B1 reading
+Our school replaced plastic cups with reusable ones in March. Waste fell by half, although some students still forget to return the cups. ¶What problem remains?|Some cups are not returned|Waste has doubled|Plastic cups are back|Students dislike the cups|“Although” kalan sorunu tanıtır.
+Selin was nervous before her talk. She practised in front of her cat, then her family. When the day came, her voice hardly shook. ¶How did practice help Selin?|She sounded calmer|She forgot her talk|She changed her topic|She spoke more loudly|“Hardly shook” neredeyse hiç titremedi demek.
+The café doesn't take bookings, yet people queue for an hour. The owner says the wait is part of the experience. ¶What does the owner think about the queue?|It adds to the visit|It should be shorter|It scares customers|It is caused by bookings|“part of the experience” olumlu bir bakıştır.
+If you find the blue route too steep, turn left at the bridge. The green path is longer but almost flat. ¶Who is the green path best for?|Walkers who want an easy climb|Walkers in a hurry|Walkers who love steep hills|Walkers without shoes|“longer but almost flat” ne sağlar?
+Many people think bats are blind. In fact, they can see, but they rely on sound to hunt in the dark. ¶What does the text correct?|A common false belief|A spelling mistake|A hunting law|A bat's name|“In fact” yaygın bir yanlışı düzeltir.
+The repair cost more than a new printer would have. Still, Deniz was pleased not to throw the old one away. ¶Why was Deniz pleased?|Nothing was wasted|The repair was cheap|The new printer was better|The shop was close|“not to throw away” ifadesine odaklan.
+#B2 reading
+The trial cut commuting time, but staff reported feeling isolated. The company now asks teams to meet in person twice a month. ¶Why were the monthly meetings introduced?|To reduce loneliness|To shorten journeys|To test new staff|To cut office costs|“Isolated” duygusuna verilen yanıt.
+Critics praised the actor's performance while admitting the script gave her little to work with. ¶What did critics think of the script?|It was weak|It was outstanding|It was too long|It was written by her|“gave her little to work with” bir eleştiridir.
+The survey reached only people with internet access, so its claim that “everyone shops online” should be treated with caution. ¶What is the writer's main criticism?|The sample was not representative|The survey was too expensive|Online shopping is harmful|People lied in the survey|Kimlere ulaşıldığına dikkat et.
+Far from discouraging her, the rejection made Aylin rewrite the novel, and that version won the prize. ¶What effect did the rejection have?|It led to a better book|It ended her career|It delayed the prize|It changed the publisher|“Far from” beklenen etkinin tersini anlatır.
+The council insists the road is safe. Residents, who have counted nine accidents since spring, are not reassured. ¶What do residents feel?|They still doubt the road's safety|They trust the council|They want a wider road|They caused the accidents|“Not reassured”: içleri rahat değil.
+Though marketed as natural, the drink contains more sugar than most sodas, a fact printed only in tiny letters. ¶What does the writer suggest?|The marketing is misleading|The drink is healthy|Sodas are natural|The label is clear|“tiny letters” gizlenen bir bilgiye işaret eder.
+#A1 listening
+Good morning. Can I have a tea and a cheese sandwich, please? ¶Where is the speaker?|In a café|At school|In a bank|On a farm|Yiyecek ve içecek istiyor.
+My phone number is five, three, one, double four. ¶What are the last two digits?|Four and four|One and four|Three and one|Five and five|“Double four” iki tane dört.
+It's ten past three. The lesson starts at half past three. ¶When does the lesson start?|3:30|3:10|2:30|3:15|“Half past three” üç buçuk.
+This is my sister Defne. She is a nurse. She works at night. ¶What is Defne's job?|Nurse|Teacher|Cook|Driver|“She is a …” kısmını dinle.
+Turn left at the bank. The library is next to the park. ¶What is next to the park?|The library|The bank|The school|The cinema|“Next to” öncesini dinle.
+I like apples and bananas, but I don't like oranges. ¶Which fruit doesn't the speaker like?|Oranges|Apples|Bananas|Grapes|“But I don't like” sonrasını dinle.
+#A2 listening
+The train to Ankara is twenty minutes late. It will now leave at five past eight. ¶When will the train leave?|8:05|8:20|7:45|8:25|“Will now leave at” sonrasını dinle.
+I wanted the red jacket, but they only had it in blue, so I didn't buy anything. ¶What did the speaker buy?|Nothing|A red jacket|A blue jacket|Two jackets|“Didn't buy anything” kısmına dikkat.
+Tomorrow will start sunny, but take an umbrella for the afternoon. ¶What will the weather be like in the afternoon?|Rainy|Sunny|Snowy|Foggy|Şemsiye neden gerekir?
+Can you feed the fish while I'm away? The food is on top of the fridge, not in the cupboard. ¶Where is the fish food?|On top of the fridge|In the cupboard|In the fridge|Next to the fish|“Not” ile dışlananı ele.
+We usually play tennis on Saturdays, but this week the court is closed, so we're going swimming. ¶What will they do this Saturday?|Go swimming|Play tennis|Stay at home|Watch a match|“This week” sonrasını dinle.
+Excuse me, I ordered soup, but this is a salad. ¶What is the problem?|The waiter brought the wrong food|The soup is cold|The bill is wrong|The salad is too small|“But this is” kısmını dinle.
+#B1 listening
+I almost took the job in London. The money was better, but I couldn't imagine leaving my grandmother alone. ¶Why did the speaker say no to the job?|For family reasons|The pay was low|London was too far to visit|The job was boring|“But” sonrasında gerçek neden var.
+The tickets are sold out online, but the box office keeps a few for people who come early. ¶How can you still get a ticket?|Go to the box office early|Buy one online|Phone a friend|Wait until next year|“But” sonrasını dinle.
+At first I hated running. After a month I started to enjoy the quiet, and now I miss it on rest days. ¶How does the speaker feel about running now?|She enjoys it|She hates it|She is afraid of it|She has stopped|“At first” ile “now” arasındaki farkı yakala.
+You don't have to bring anything, but if you insist, a dessert would be lovely. ¶What does the speaker say about bringing food?|It is optional|It is required|It is forbidden|It is too expensive|“Don't have to” zorunlu değil demektir.
+My brother said he'd fixed the tap. Well, the kitchen floor is wet again this morning. ¶What does the speaker suggest?|The tap still leaks|The tap is new|The floor was cleaned|The brother is away|Islak zemin neyi gösterir?
+Let's meet at six instead of five, because my last class has been moved. ¶What has changed?|The meeting time|The meeting place|The day|The teacher|“Instead of” neyi değiştiriyor?
+#B2 listening
+I wouldn't say the course was a waste of time, but I expected far more for that price. ¶What is the speaker's opinion?|The course was not worth the price|The course was excellent|The course was free|The course was too short|“But” sonrasında asıl eleştiri var.
+Had the pilot not noticed the light, we might be telling a very different story tonight. ¶What does the speaker imply?|The pilot prevented an accident|The pilot caused a delay|The light was unnecessary|The story is invented|Gerçekleşmemiş bir koşul anlatılıyor.
+The manager said she would look into it, which, in my experience, means nothing will happen. ¶How does the speaker feel?|Doubtful|Hopeful|Grateful|Surprised|“In my experience” sonrasını dinle.
+On paper the two candidates are equal, but only one of them asked us a single question. ¶What impressed the speaker?|Showing interest|Having more experience|Writing neatly|Arriving early|Soru sormak neyi gösterir?
+We could repaint the room, or we could finally admit that the damp is the real issue. ¶What does the speaker think they should do?|Deal with the damp|Choose a new colour|Sell the house|Paint twice|“Finally admit” asıl sorunu gösterir.
+Sales went up in May, but that was mostly down to the discount, so let's not celebrate yet. ¶Why is the speaker careful?|The rise may not last|Sales fell in May|The discount failed|The figures are lost|“Down to the discount” artışın nedenidir.
+#A1 writing
+Boşluğu doldur: I ___ a student. (olmak)|am|“I” ile am kullanılır.
+Çoğul yap: one book, two ___|books|Çoğul için -s ekle.
+İngilizcesini yaz: “kedi”|cat/a cat/the cat|Üç harfli bir hayvan.
+Boşluğu doldur: ___ is your name? (ne)|what|“Ne” soru kelimesi.
+Tersini yaz: hot → ___|cold|Sıcağın karşıtı.
+İngilizceye çevir: “Mutluyum.”|i am happy/i'm happy|I am + sıfat.
+#A2 writing
+Geçmiş zamanını yaz: buy → ___|bought|Düzensiz fiil: b-o-u-g-h-t.
+Boşluğu doldur: He is taller ___ me.|than|Karşılaştırma sözcüğü.
+İngilizceye çevir: “Dün geldi.” (She)|she came yesterday/yesterday she came|Come → came.
+Boşluğu doldur: I was born ___ 2012.|in|Yıllarla “in” kullanılır.
+Soru yap: You like jazz. → ___ you like jazz?|do|Simple present sorusu için yardımcı fiil.
+En üstünlük derecesini yaz: good → the ___|best|Düzensiz sıfat: good, better, …
+#B1 writing
+Boşluğu doldur: I have never ___ sushi. (eat)|eaten/tried|Present perfect için fiilin üçüncü hâli.
+Tek kelimeyle bağla: She was tired, ___ she went to bed.|so|Sonuç bildiren iki harfli bağlaç.
+Edilgen yap: They clean the office. → The office ___ cleaned.|is|Present passive: am/is/are + V3.
+Boşluğu doldur: He's the boy ___ won the race.|who/that|Kişiler için ilgi zamiri.
+İngilizceye çevir: “Yağmur yağarsa evde kalırım.”|if it rains, i will stay at home/if it rains, i'll stay at home/if it rains i will stay at home/if it rains i'll stay at home/i will stay at home if it rains/i'll stay at home if it rains/if it rains, i will stay home/if it rains, i'll stay home/if it rains i'll stay home/if it rains, i stay at home/if it rains, i stay home|If + present, will + fiil.
+Boşluğu doldur: I used ___ live in Bursa.|to|Eski alışkanlık: used …
+#B2 writing
+Boşluğu doldur: I wish I ___ more time. (have)|had|“I wish” ile geçmiş zaman biçimi.
+Tek kelime yaz: ___ of the rain, the match continued. (rağmen: in ___)|spite|“In … of” kalıbı.
+İsim hâlini yaz: decide → ___|decision/a decision|-sion ekiyle biter.
+Boşluğu doldur: Not only ___ he sing, but he also dances.|does/can|“Not only” başta olunca yardımcı fiil özneden önce gelir.
+Boşluğu doldur: She got her car ___ yesterday. (repair)|repaired|Ettirgen: get something + V3.
+Boşluğu doldur: No sooner had I sat down ___ the phone rang.|than|“No sooner … than” kalıbı.
+#A1 communication
+“How are you?”|I'm fine, thanks.|I'm ten.|It's Monday.|Yes, please.|Hâl hatır sorusu.
+“Thank you!”|You're welcome.|Good night.|I'm sorry.|Me too.|Teşekküre verilen yanıt.
+You meet someone for the first time. What do you say?|Nice to meet you.|See you tomorrow.|Happy birthday.|Well done.|İlk tanışmada söylenir.
+“Can I sit here?” (Boş bir koltuk)|Yes, of course.|No, I'm not.|It's five.|I sit.|İzin ver.
+You want the price. What do you ask?|How much is it?|How old is it?|Where is it?|What time is it?|Fiyat sorusu: How much …
+“Goodbye!”|See you later.|Nice to meet you.|Good morning.|I'm hungry.|Vedalaşma yanıtı.
+#A2 communication
+“Would you like some more cake?” (İstemiyorsun)|No, thank you. I'm full.|Yes, I would like.|I don't like you.|No, I can't.|Kibarca reddet.
+“I failed my driving test.”|Oh no, I'm sorry to hear that.|Congratulations!|You're welcome.|Same to you.|Üzücü habere uygun yanıt.
+You are lost. What do you say?|Excuse me, how do I get to the station?|Excuse me, is the station nice?|The station is late.|I get the station.|Kibarca yol sor.
+“Shall we watch a film?” (Kabul et)|Good idea!|I watched it.|No, let's.|You're right to me.|Öneriyi kabul et.
+“Hello, can I speak to Mr Kaya?” (O dışarıda)|I'm afraid he's out at the moment.|He isn't speaking.|I'm Mr Kaya's.|Who cares?|Telefonda kibar bir yanıt.
+You step on someone's foot.|I'm so sorry!|Never mind.|Excuse you.|Good luck.|Özür dile.
+#B1 communication
+“Do you mind if I open the window?” (Sorun değil)|Not at all, go ahead.|Yes, I mind it so much, please do.|I don't open.|Yes, it does.|“Do you mind”a “hayır” demek izin vermektir.
+You disagree politely in a discussion.|I see your point, but I'm not sure I agree.|You are wrong.|That's stupid.|I agree completely.|Önce karşındakini anladığını göster.
+“I've got a job interview tomorrow.”|Good luck! I'm sure you'll do well.|Get well soon.|What a pity.|Never mind.|Destek ver.
+You didn't understand an instruction.|Could you explain that once more, please?|Explain!|I understand you.|What do you explain?|Kibarca tekrar iste.
+“Sorry I'm late, the bus broke down.”|Don't worry, these things happen.|Yes, you are the bus.|I'm late too tomorrow.|It's my pleasure.|Anlayış göster.
+You want to suggest a different plan.|How about going on Sunday instead?|You must go Sunday.|I went on Sunday.|Sunday is a day.|“How about” ile öner.
+#B2 communication
+Your colleague's idea is good but expensive.|It's a strong idea, though I wonder whether we can afford it.|Forget it, it costs too much.|It's expensive, so it's good.|I've no idea.|Önce olumlu yönü söyle, sonra kaygını belirt.
+“I can't thank you enough for your help.”|Don't mention it, I was glad to help.|You can thank me more.|It wasn't enough.|I don't mention you.|Alçakgönüllü bir yanıt.
+You need to end a long phone call politely.|I'd better let you go. It was great talking to you.|Stop talking now.|I'm hanging up on you.|You talk a lot.|Karşı tarafı düşünerek bitir.
+A customer complains about a late delivery.|I do apologise. Let me find out what happened.|It's not my department.|Deliveries are late.|You should be patient.|Özür ve çözüm bir arada olsun.
+You want to interrupt a meeting politely.|Sorry to jump in, but could I add something?|Quiet, please.|I am adding.|Let me finish me.|Söz isterken yumuşat.
+“Rumour has it they're getting married.”|Really? I'd take that with a pinch of salt.|Yes, please pass the salt.|I have a rumour.|They got salt.|“With a pinch of salt”: temkinli yaklaşmak.

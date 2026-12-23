@@ -1,0 +1,39 @@
+*The Silent Lighthouse|Sessiz Fener|Kasabanın feneri üç gecedir yanmıyor. İpuçlarını çözün, fenerciyi bulun.
+%The Dark Night|On Monday night, the light did not turn on. The town woke up to a thick fog. Someone had left the door open.
+?What does “thick fog” do?|It makes it hard to see|It makes the sea warm|It makes you hungry|Kalın sis görüşü kapatır.
+?The door was open. Someone ___ it open.|left|leave|leaving|Geçmiş zaman: leave → left.
+!Boşluğu doldur: The light did not turn ___.|on|“Açılmak” için turn …
+%The Wet Footprints|Small, wet footprints went down the stairs to the boats. They were too small for a person.
+?The footprints were too small for a person. Who made them?|Probably an animal|A tall man|The mayor|Kişi için çok küçükse…
+?The footprints ___ down to the boats.|went|gone|goes|Go → went.
+!“Merdiven”in İngilizcesi: st____|stairs|Hikâyede geçiyor: down the …
+%The Keeper Returns|Under the boats they found a baby seal, asleep on the keeper's lamp cloth. The keeper laughed: “So you took it!” That night, the light came back.
+?Why was the light off?|The seal took the lamp cloth|The keeper was angry|The sea was high|“So you took it!” cümlesine bak.
+?How did the keeper react?|He found it funny|He was furious|He cried|He “laughed”.
+!Boşluğu doldur: That night, the light came ___.|back|Geri geldi.
+*The Missing Recipe|Kayıp Tarif|Festival yarın, ama ünlü çorbanın tarifi kayıp. Kasaba birlikte arıyor.
+%An Empty Box|Grandma Nur opened her recipe box, but it was empty. “I had it on Sunday,” she said. “I lent it to somebody.”
+?What does “I lent it” mean?|I gave it for a short time|I lost it|I bought it|Lend: ödünç vermek.
+?The box was empty. There was ___ in it.|nothing|something|anything|Boş kutu.
+!Boşluğu doldur: “I had it ___ Sunday.”|on|Günlerle kullanılan edat.
+%The Smell of Mint|A smell of mint came from the bakery. The baker looked nervous and closed the window quickly.
+?How did the baker feel?|Nervous|Proud|Sleepy|“looked …” sonrasını oku.
+?He closed the window ___.|quickly|quick|quicker|Fiili niteleyen zarf: -ly.
+!“Fırın (dükkân)” İngilizcesi: b_____|bakery|Hikâyede geçiyor: came from the …
+%Soup for Everyone|The baker had borrowed the recipe to cook a surprise. Two hundred bowls were ready. “Next time, just ask!” said Grandma Nur, smiling.
+?Why did the baker take the recipe?|To prepare a surprise|To sell it|To burn it|“to cook a surprise”.
+?Two hundred bowls ___ ready.|were|was|is|Çoğul geçmiş: were.
+!Boşluğu doldur: The baker had ___ the recipe. (ödünç almak)|borrowed|Borrow → had + V3.
+*The Clock That Ran Backwards|Geri Giden Saat|Kasaba saati geriye doğru işliyor. Çocuklar nedenini bulmalı.
+%Strange Morning|The clock said nine, then eight, then seven. The bus driver was confused, and the school bell never rang.
+?What was strange about the clock?|It went backwards|It was too loud|It was new|Dokuz, sekiz, yedi…
+?The bus driver was ___.|confused|confusing|confuse|Kişinin duygusu: -ed.
+!Boşluğu doldur: The school bell never ___. (ring)|rang|Ring → rang.
+%Inside the Tower|Inside the tower, a crow had built a nest between the wheels. Three eggs lay in the warm dark.
+?Where was the nest?|Between the wheels|On the roof|In the school|“between” sözcüğünü bul.
+?The crow ___ a nest there.|had built|has build|building|Had + V3.
+!“Yumurtalar” İngilizcesi:|eggs|Üç tane vardı.
+%A New Home|The children moved the nest carefully to an old hat on the roof. The wheels turned forwards again, and the crow watched the time go by.
+?How did they move the nest?|With care|In a hurry|By throwing it|“carefully” ne demek?
+?What did the nest go into?|An old hat|A box|A bag|“to an old …”.
+!“Backwards” sözcüğünün tersi:|forwards/forward|Çarklar yeniden … döndü.

@@ -1,0 +1,66 @@
+@food|Food & Café|Yemek ve kafe|Yiyecek ve içecek isterken “Can I have … please?” ya da “I'd like …” kullan. Sayılamayan şeylerde “some” ve “a piece of” işine yarar.|I'd like a slice of cake and a glass of water, please.
+bread|ekmek|bred|We buy fresh bread every morning.
+cheese|peynir|tʃiːz|He puts cheese on his toast.
+a slice of cake|bir dilim pasta|ə slaɪs əv keɪk|She ate a slice of cake after lunch.
+delicious|lezzetli|dɪˈlɪʃəs|This soup is delicious.
+spicy|baharatlı, acı|ˈspaɪsi|The sauce is too spicy for me.
+the bill|hesap|ðə bɪl|Could we have the bill, please?
+order|sipariş vermek|ˈɔːdə(r)|Are you ready to order?
+waiter|garson|ˈweɪtə(r)|The waiter brought our drinks.
+vegetables|sebzeler|ˈvedʒtəblz|Fresh vegetables are good for you.
+dessert|tatlı|dɪˈzɜːt|I'll have ice cream for dessert.
+recipe|yemek tarifi|ˈresəpi|My aunt gave me her soup recipe.
+taste|tadına bakmak|teɪst|Taste the soup before you add salt.
+hungry|aç|ˈhʌŋɡri|I'm hungry because I missed lunch.
+a glass of water|bir bardak su|ə ɡlɑːs əv ˈwɔːtə(r)|He asked for a glass of water.
+book a table|masa ayırtmak|bʊk ə ˈteɪbl|I'd like to book a table for two.
+fresh|taze|freʃ|The fish smells fresh.
+?You are at a café. Which sentence is the most polite?|Could I have a tea, please?|Give me tea.|I want tea now.|Tea, quick.|“Could I” ve “please” kibarlık katar.
+?There isn't ___ sugar in my coffee.|any|some|many|a|Olumsuz cümlede “any” kullan.
+~The soup of the day is tomato, but we can also make lentil soup in ten minutes.¶What is ready right now?|Tomato soup|Lentil soup|Fish soup|No soup|“Soup of the day” hazır olandır.
+=Hesabı iste.|Could we|have|the bill,|please?|+do|+has
+?“I'm full” in a restaurant means:|I have eaten enough.|I am very hungry.|The table is full.|I need more food.|Doydum demek.
+@travel|Travel & City|Yolculuk ve şehir|Yol tarifinde emir kipi kullanılır: “Turn left”, “Go straight on”. Yer sorarken “Where is …?” ya da “How do I get to …?” de.|Go straight on and turn left at the traffic lights.
+passport|pasaport|ˈpɑːspɔːt|Don't forget your passport.
+luggage|bagaj|ˈlʌɡɪdʒ|Our luggage is very heavy.
+platform|peron|ˈplætfɔːm|The train leaves from platform four.
+turn left|sola dön|tɜːn left|Turn left at the corner.
+go straight on|düz devam et|ɡəʊ streɪt ɒn|Go straight on for two minutes.
+crossroads|kavşak|ˈkrɒsrəʊdz|Turn right at the crossroads.
+a return ticket|gidiş dönüş bileti|ə rɪˈtɜːn ˈtɪkɪt|She bought a return ticket to Bursa.
+delay|gecikme|dɪˈleɪ|There is a delay because of the snow.
+miss the train|treni kaçırmak|mɪs ðə treɪn|Hurry up, or we'll miss the train.
+abroad|yurt dışında|əˈbrɔːd|My cousin studies abroad.
+map|harita|mæp|We looked at the map together.
+traffic jam|trafik sıkışıklığı|ˈtræfɪk dʒæm|We sat in a traffic jam for an hour.
+on foot|yürüyerek|ɒn fʊt|The castle is easy to reach on foot.
+sightseeing|gezip görme|ˈsaɪtsiːɪŋ|We went sightseeing in Rome.
+souvenir|hediyelik eşya|ˌsuːvəˈnɪə(r)|He bought a small souvenir.
+arrive|varmak|əˈraɪv|We arrive at nine in the evening.
+?You are looking for the museum. What do you ask?|How do I get to the museum?|How is the museum getting?|Where do museum?|When the museum is?|“How do I get to” yol sorar.
+?We arrived ___ the airport two hours early.|at|to|in to|on|Havaalanı gibi noktalarla “arrive at” kullanılır.
+~Go past the bank, take the second street on the right, and the hotel is opposite the park.¶What is opposite the hotel?|The park|The bank|The station|The school|“Opposite” karşısında demek.
+=Trafik ışıklarından sağa dön.|Turn|right|at|the traffic lights.|+left|+on
+?“The flight is delayed” means:|It will leave late.|It is cancelled.|It left early.|It is full.|Delayed: gecikmeli.
+@nature|Nature & Weather|Doğa ve hava|Hava durumunda “It is …” ya da “It's …-ing” kullan: “It's windy”, “It's raining”. Hayvanların yeteneklerini “can” ile anlat.|It's windy today, but the forest is warm and quiet.
+storm|fırtına|stɔːm|The storm broke a tree.
+rainbow|gökkuşağı|ˈreɪnbəʊ|A rainbow appeared after the rain.
+forest|orman|ˈfɒrɪst|Bears live in this forest.
+wildlife|yaban hayatı|ˈwaɪldlaɪf|We must protect wildlife.
+freezing|dondurucu|ˈfriːzɪŋ|It's freezing outside today.
+windy|rüzgârlı|ˈwɪndi|It's too windy to fly a kite.
+fog|sis|fɒɡ|The fog hid the mountain.
+butterfly|kelebek|ˈbʌtəflaɪ|A butterfly landed on my hand.
+climb|tırmanmak|klaɪm|Goats can climb steep rocks.
+river|nehir|ˈrɪvə(r)|The river is cold and clear.
+recycle|geri dönüştürmek|ˌriːˈsaɪkl|We recycle paper and glass.
+pollution|kirlilik|pəˈluːʃn|Air pollution is a serious problem.
+protect|korumak|prəˈtekt|Trees protect us from the sun.
+wave|dalga|weɪv|A big wave hit the boat.
+sunset|gün batımı|ˈsʌnset|The sunset was orange and pink.
+endangered|nesli tükenmekte|ɪnˈdeɪndʒəd|The panda was once endangered.
+?It's ___ today. Hold on to your hat!|windy|sunny|warm|dry|Şapkanı uçuran hava.
+?Penguins are birds, but they ___ fly.|can't|can|don't can|aren't|Yetenek yok: can't.
+~In the morning there will be fog in the valley, but by noon the sky will be clear.¶What will the weather be like at noon?|Clear|Foggy|Rainy|Snowy|“By noon” sonrasını dinle.
+=Yaban hayatını korumalıyız.|We|must|protect|wildlife.|+protects|+musts
+?Which action helps reduce pollution?|Cycling instead of driving|Leaving lights on|Burning rubbish|Buying more plastic|Havayı daha az kirleten eylem.
