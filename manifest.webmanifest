@@ -1,0 +1,2 @@
+{"name": "Kelime Kasabası", "short_name": "Kasaba", "lang": "tr", "start_url": "./", "display": "standalone", "background_color": "#79c75a", "theme_color": "#221c3a",
+ "icons": [{"src": "ikon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "ikon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}
